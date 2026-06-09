@@ -1,0 +1,152 @@
+/* Frame: System Log (FORMS/log.php) */
+
+.vms-log-header-flex{
+  display:flex;
+  align-items:center;
+  gap:1rem;
+}
+
+.vms-log-dashboard-icon{
+  font-size:5rem;
+  color:#4facfe;
+  margin-bottom:1.5rem;
+}
+
+.vms-log-coming-soon-row{
+  display:flex;
+  gap:1.5rem;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.vms-log-stats-grid{
+  margin-bottom:2rem;
+}
+
+.vms-log-dashboard-card{
+  text-align:center;
+  padding:3rem 2rem;
+}
+
+.vms-log-dashboard-icon{
+  font-size:5rem;
+  color:#4facfe;
+  margin-bottom:1.5rem;
+}
+
+.vms-log-dashboard-title{
+  font-size:2rem;
+  margin-bottom:1rem;
+}
+
+.vms-log-dashboard-subtitle{
+  font-size:1.2rem;
+  color:rgba(255,255,255,0.8);
+  margin-bottom:2rem;
+}
+
+.vms-log-coming-soon-row{
+  display:flex;
+  gap:1.5rem;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.vms-log-coming-soon-icon-search{ color:#00f2fe; }
+.vms-log-coming-soon-icon-shield{ color:#f59e0b; }
+.vms-log-coming-soon-icon-bug{ color:#ef4444; }
+
+.vms-log-dashboard-footer{
+  margin-top:2rem;
+  color:rgba(255,255,255,0.6);
+  font-size:0.95rem;
+}
+
+.vms-log-section-wrap{ margin-top:2rem; }
+
+.vms-log-section-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+
+.vms-log-section-heading{
+  margin:0 0 0.5rem 0;
+  font-size:1.6rem;
+  font-weight:600;
+}
+
+.vms-log-section-description{
+  margin:0;
+  color:rgba(255,255,255,0.7);
+}
+
+.vms-log-section-actions{
+  display:flex;
+  gap:0.75rem;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+}
+
+.vms-log-table-container{ margin-top:1.25rem; }
+
+/* Scrollable log table (match other tables) */
+.vms-log-table-container.table-scroll {
+  overflow-x: hidden;
+  overflow-y: auto;
+  max-height: 600px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.vms-log-table-container.table-scroll thead th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: rgba(79, 172, 254, 0.15);
+}
+
+.vms-log-table-container.table-scroll::-webkit-scrollbar {
+  width: 12px;
+}
+
+.vms-log-table-container.table-scroll::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.05);
+  border-radius: 6px;
+}
+
+.vms-log-table-container.table-scroll::-webkit-scrollbar-thumb {
+  background: rgba(79,172,254,0.5);
+  border-radius: 6px;
+}
+
+.vms-log-table-container.table-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(79,172,254,0.8);
+}
+
+
+.vms-log-table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+.vms-log-th{
+  text-align:left;
+  padding:0.75rem 1rem;
+  border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.vms-log-td{
+  padding:0.85rem 1rem;
+  border-bottom:1px solid rgba(255,255,255,0.07);
+  color:rgba(255,255,255,0.9);
+}
+
+.vms-log-empty-td{
+  padding:2rem 1rem;
+  text-align:center;
+  color:rgba(255,255,255,0.7);
+}
+

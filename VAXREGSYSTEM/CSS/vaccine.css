@@ -1,0 +1,201 @@
+/* Vaccine Module Styles */
+
+/*
+  Unify vaccine table look with the shared system table design.
+  Other pages use:
+    - CSS/employee.css for #empTable/#monTable/#reportsTable
+  This page should follow the same header + cell padding/borders/hover behavior.
+*/
+
+#vaccineTable {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  color: #fff;
+  font-size: 0.875rem;
+  white-space: normal;
+  word-break: break-word;
+}
+
+#vaccineTable th,
+#vaccineTable td {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#vaccineTable thead {
+  background: rgba(79, 172, 254, 0.15);
+}
+
+#vaccineTable th {
+  padding: 0.5rem 0.4rem;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid rgba(79, 172, 254, 0.3);
+}
+
+#vaccineTable td {
+  padding: 0.5rem 0.4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  vertical-align: middle;
+}
+
+#vaccineTable tbody tr:hover {
+  background: rgba(79, 172, 254, 0.08);
+}
+
+/* Specific column widths */
+#vaccineTable th:nth-child(1),
+#vaccineTable td:nth-child(1) { width: 25%; } /* Vaccine Name */
+#vaccineTable th:nth-child(2),
+#vaccineTable td:nth-child(2) { width: 12%; } /* Lot No. */
+#vaccineTable th:nth-child(3),
+#vaccineTable td:nth-child(3) { width: 10%; } /* Quantity */
+#vaccineTable th:nth-child(4),
+#vaccineTable td:nth-child(4) { width: 10%; } /* Unit */
+#vaccineTable th:nth-child(5),
+#vaccineTable td:nth-child(5) { width: 12%; } /* Doses per vial */
+#vaccineTable th:nth-child(6),
+#vaccineTable td:nth-child(6) { width: 16%; } /* Expiry Date */
+#vaccineTable th:nth-child(7),
+#vaccineTable td:nth-child(7) { width: 15%; text-align: center; } /* Actions */
+
+
+/* Status badges for vaccine */
+#vaccineTable .status-badge {
+  padding: 0.25em 0.5em;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+#vaccineTable .status-active {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+}
+
+#vaccineTable .status-inactive {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+/* Action buttons */
+#vaccineTable .action-buttons {
+  display: flex;
+  gap: 0.25rem;
+  justify-content: center;
+}
+
+#vaccineTable .btn-action {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  font-size: 0.8rem;
+}
+
+#vaccineTable .btn-edit {
+  background: rgba(59, 130, 246, 0.2);
+  color: #3b82f6;
+}
+
+#vaccineTable .btn-edit:hover {
+  background: rgba(59, 130, 246, 0.4);
+  transform: translateY(-1px);
+}
+
+#vaccineTable .btn-delete {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+#vaccineTable .btn-delete:hover {
+  background: rgba(239, 68, 68, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Vaccine-specific overrides */
+#vaccineTable .low-stock {
+  background: rgba(239, 68, 68, 0.2) !important;
+  color: #ef4444;
+  font-weight: 500;
+}
+
+#vaccineTable .expiring-soon {
+  background: rgba(245, 101, 101, 0.3) !important;
+  color: #f97316;
+  font-weight: 500;
+}
+
+.status-low-stock,
+.status-expiring {
+  padding: 0.2em 0.4em;
+  border-radius: 8px;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.status-low-stock {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+.status-expiring {
+  background: rgba(245, 101, 101, 0.3);
+  color: #f97316;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  #vaccineTable {
+    min-width: 800px;
+    font-size: 0.85rem;
+  }
+  
+  #vaccineTable th,
+  #vaccineTable td {
+    padding: 0.5rem 0.3rem;
+  }
+  
+  #vaccineTable th {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 768px) {
+  #vaccineTable {
+    min-width: 600px;
+  }
+  
+  .table-container.table-scroll {
+    overflow-x: auto !important;
+  }
+}
+
+.vaccine-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .vaccine-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+

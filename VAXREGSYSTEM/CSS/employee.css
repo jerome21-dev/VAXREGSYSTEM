@@ -1,0 +1,358 @@
+/* TGHVMS Employee Module Styles */
+
+/* Employee-specific table enhancements */
+#empTable, #monTable, #reportsTable, #vaccineTable, #subreportsTable {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  color: #fff;
+  font-size: 0.875rem;
+  white-space: normal;
+  word-break: break-word;
+}
+
+#vaccineTable, #subreportsTable {
+  width: 100%;
+  min-width: 0;
+  table-layout: initial;
+  border-collapse: collapse;
+  color: #fff;
+  font-size: 0.875rem;
+  white-space: normal;
+  word-break: break-word;
+}
+
+#empTable th,
+#empTable td,
+#monTable th,
+#monTable td, 
+#reportsTable th, 
+#reportsTable td,
+#vaccineTable th,
+#vaccineTable td,
+#subreportsTable th,
+#subreportsTable td {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#empTable thead,
+#monTable thead,
+#reportsTable thead,
+#vaccineTable thead,
+#subreportsTable thead {
+  background: rgba(79, 172, 254, 0.15);
+}
+
+#empTable th,
+#monTable th,
+#reportsTable th,
+#vaccineTable th,
+#subreportsTable th {
+  padding: 0.5rem 0.4rem;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid rgba(79, 172, 254, 0.3);
+}
+
+#monTable th:nth-child(1),
+#monTable td:nth-child(1) { width: 8%; }
+#monTable th:nth-child(2),
+#monTable td:nth-child(2) { width: 25%; }
+#monTable th:nth-child(3),
+#monTable td:nth-child(3) { width: 25%; }
+#monTable th:nth-child(4),
+#monTable td:nth-child(4) { width: 12%; }
+#monTable th:nth-child(5),
+#monTable td:nth-child(5) { width: 12%; }
+#monTable th:nth-child(6),
+#monTable td:nth-child(6) { width: 8%; }
+
+#empTable td,
+#monTable td,
+#reportsTable td,
+#vaccineTable td,
+#subreportsTable td {
+  padding: 0.5rem 0.4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  vertical-align: middle;
+}
+
+#empTable tbody tr:hover,
+#monTable tbody tr:hover,
+#reportsTable tbody tr:hover,
+#vaccineTable tbody tr:hover,
+#subreportsTable tbody tr:hover {
+  background: rgba(79, 172, 254, 0.08);
+}
+
+#empTable .name-cell {
+  font-weight: 500;
+  color: #4facfe;
+}
+
+#empTable .position-cell,
+#empTable .office-cell {
+  white-space: nowrap;
+}
+
+/* No ellipsis - full content sizing with scroll */
+
+select option{
+  background-color:  #1b202e;
+  color: #fcfcfc;
+}
+
+#empTable .status-badge {
+  padding: 0.35em 0.75em;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.status-active {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+}
+
+.status-inactive {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+/* Action buttons in table */
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-action {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.btn-edit {
+  background: rgba(59, 130, 246, 0.2);
+  color: #3b82f6;
+}
+
+.btn-edit:hover {
+  background: rgba(59, 130, 246, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-delete {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+.btn-delete:hover {
+  background: rgba(239, 68, 68, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Scrollable table container - FORCED HORIZONTAL SCROLL */
+.table-container.table-scroll,
+.table-scroll {
+  overflow-x: hidden;
+  overflow-y: auto;
+  max-height: 600px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+/* Freeze table headers on vertical scroll (sticky header) */
+.table-container.table-scroll thead th,
+.table-scroll thead th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: rgba(79, 172, 254, 0.15);
+}
+
+
+.table-container.table-scroll::-webkit-scrollbar,
+.table-scroll::-webkit-scrollbar {
+  height: 12px;
+}
+
+.table-container.table-scroll::-webkit-scrollbar-track,
+.table-scroll::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.05);
+  border-radius: 6px;
+}
+
+.table-container.table-scroll::-webkit-scrollbar-thumb,
+.table-scroll::-webkit-scrollbar-thumb {
+  background: rgba(79,172,254,0.5);
+  border-radius: 6px;
+}
+
+.table-container.table-scroll::-webkit-scrollbar-thumb:hover,
+.table-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(79,172,254,0.8);
+}
+
+/* Large modal for add/edit */
+.modal-wide .modal-content {
+  max-width: 700px;
+  position: relative;
+  z-index: 1070;
+}
+
+.modal {
+  position: fixed !important;
+  z-index: 1060 !important;
+}
+
+.modal-body {
+  padding: 1.5rem 2rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  backdrop-filter: blur(10px);
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.form-control.date-picker[type="date"] {
+  color: #fff;
+  background: rgba(255,255,255,0.05);
+  cursor: pointer;
+}
+
+.form-control.date-picker[type="date"]:focus {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+.form-control.date-picker[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  #empTable {
+    min-width: 800px;
+  }
+
+  #monTable { font-size: 0.75rem; }
+  #monTable th, #monTable td { padding: 0.3rem 0.2rem; }
+}
+
+/* Coming soon badges (reused from account/log pages) */
+.coming-soon-badge {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.coming-soon-badge i {
+  font-size: 1.3rem;
+}
+
+/* Export button styling */
+.btn-export {
+  background: rgba(139, 92, 246, 0.8);
+  color: white;
+}
+
+.btn-export:hover {
+  background: rgba(139, 92, 246, 1);
+  transform: translateY(-2px);
+}
+
+/* Filter buttons for monitoring */
+.filter-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 0 1rem 0 0;
+}
+
+.filter-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.75rem 1.25rem;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.9);
+  border-radius: 50px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+.filter-btn:hover {
+  border-color: rgba(79, 172, 254, 0.5);
+  background: rgba(79, 172, 254, 0.15);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(79, 172, 254, 0.2);
+}
+
+.filter-btn.active {
+  border-color: #4facfe;
+  background: rgba(79, 172, 254, 0.25);
+  color: #4facfe;
+  box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.15);
+  transform: translateY(-1px);
+}
+
+.filter-btn i {
+  font-size: 1rem;
+  width: 1.1em;
+}
+
+@media (max-width: 768px) {
+  .filter-buttons {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  
+  .filter-btn {
+    justify-content: center;
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+  }
+}
+

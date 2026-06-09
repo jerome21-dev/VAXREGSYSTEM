@@ -1,0 +1,12 @@
+/* Frame: Login (FORMS/login.php) */
+
+/* Kept minimal: only moved inline <style> rules from login.php */
+.error-message{
+  background:#f8d7da;
+  color:#721c24;
+  padding:10px;
+  margin-bottom:20px;
+  border-radius:5px;
+  text-align:center;
+}
+

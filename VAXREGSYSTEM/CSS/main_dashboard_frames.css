@@ -1,0 +1,56 @@
+/* Frame: Embedded Dashboard frames in main.php (account sections + edit modal) */
+
+.vms-main-sidebar-header-flex{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:1rem;
+}
+
+.vms-main-account-container-hidden{ display:none; }
+
+.vms-main-account-header-flex{
+  display:flex;
+  align-items:center;
+  gap:1rem;
+}
+
+.vms-main-account-icon{ font-size:2rem; color:#4facfe; }
+
+.vms-main-stats-grid-margin{ margin-bottom:2rem; }
+
+.vms-main-account-dashboard-card-padding{ padding:2.2rem; }
+
+.vms-main-section-title{
+  font-size:1.6rem;
+  margin-bottom:1.5rem;
+  display:flex;
+  align-items:center;
+  gap:.75rem;
+}
+
+.vms-main-section-title-icon-cog{ color:#4facfe; }
+.vms-main-section-title-icon-key{ color:#f59e0b; }
+
+.vms-main-modal-form-actions-right{
+  justify-content:flex-end;
+  margin-top:1.5rem;
+}
+
+.vms-main-dashboard-form-actions-right{
+  justify-content:flex-end;
+  margin-top:1.5rem;
+}
+
+.vms-main-edit-modal-wide{ display:none; }
+
+.vms-main-edit-modal-body{
+  max-height:70vh;
+  overflow-y:auto;
+}
+
+.vms-main-cancel-btn{
+  background:rgba(255,255,255,0.1);
+  color:white;
+}
+
